@@ -1,0 +1,18 @@
+{
+  "manifest_version": 3,
+  "name": "Current URL and Active Download",
+  "version": "1.0.0",
+  "description": "Shows the current tab URL and the current active download.",
+  "permissions": [
+    "activeTab",
+    "downloads",
+    "tabs"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Current URL and Download"
+  }
+}

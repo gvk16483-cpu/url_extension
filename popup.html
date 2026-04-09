@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Current URL and Download</title>
+    <link rel="stylesheet" href="popup.css">
+  </head>
+  <body>
+    <main class="popup">
+      <section class="panel">
+        <h1>Current Tab URL</h1>
+        <a id="currentTabLink" href="#" target="_blank" rel="noreferrer">Loading...</a>
+      </section>
+
+      <section class="panel">
+        <h2>Active Download</h2>
+        <div id="downloadContainer" class="download-card">
+          <p class="empty">Loading...</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

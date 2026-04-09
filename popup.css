@@ -1,0 +1,87 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f5f7fb;
+  color: #1f2937;
+}
+
+.popup {
+  width: 360px;
+  padding: 14px;
+}
+
+.panel {
+  background: #ffffff;
+  border: 1px solid #dbe3ee;
+  border-radius: 10px;
+  padding: 14px;
+}
+
+.panel + .panel {
+  margin-top: 12px;
+}
+
+h1,
+h2 {
+  margin: 0 0 10px;
+  font-size: 16px;
+}
+
+a {
+  color: #0f62fe;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+#currentTabLink {
+  display: inline-block;
+  max-width: 100%;
+  word-break: break-all;
+}
+
+.download-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.detail-row {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #526074;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.value {
+  font-size: 13px;
+  word-break: break-word;
+}
+
+.link {
+  display: inline-block;
+}
+
+.status {
+  color: #0f766e;
+  font-weight: 700;
+}
+
+.empty {
+  margin: 0;
+  font-size: 14px;
+  color: #526074;
+}
